@@ -14,5 +14,5 @@ I run JahFeel Automation. We build custom AI agents for businesses: [jahfeel.ai]
 
 ## Get in touch
 
-- A question or idea about one of the projects: open a Discussion or an issue on that repo.
+- A question or idea about one of the projects: open an issue on that repo, or a Discussion on OpenLevel.
 - Want an AI agent for your business: [jahfeel.ai](https://jahfeel.ai).
